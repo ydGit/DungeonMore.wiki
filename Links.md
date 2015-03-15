@@ -1,6 +1,6 @@
 My [OpenGameArt](http://opengameart.org/users/yd) page where you may find some other resources, not necessarily related to DungeonMore project.
 
-[Wordpress](https://ydstuff.wordpress.com/) page where I occasionally share resources.
+[Wordpress](https://ydstuff.wordpress.com/) page where I also share resources (occasionally).
 
 **Tutorials**:
 
