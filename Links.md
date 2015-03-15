@@ -1,3 +1,7 @@
+My [OpenGameArt](http://opengameart.org/users/yd) page where you may find some other resources, not necessarily related to DungeonMore project.
+
+[Wordpress](https://ydstuff.wordpress.com/) page where I occasionally share resources.
+
 **Tutorials**:
 
 1. Nice video tutorials about creating game assets by [CGAstym](https://www.youtube.com/user/CGAstym/)
