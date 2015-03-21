@@ -13,3 +13,5 @@ These are must-have elements. Optional stuff may include:
 2. Doors.
 
 3. Various props.
+
+![](https://github.com/ydGit/DungeonMore/blob/master/Previews/Preview07.png)
