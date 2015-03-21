@@ -12,6 +12,6 @@ These are must-have elements. Optional stuff may include:
 
 2. Doors.
 
-3. Various props.
+3. Various props, like chains, cages, crates, chests etc.
 
 ![](https://github.com/ydGit/DungeonMore/blob/master/Previews/Preview07.png)
