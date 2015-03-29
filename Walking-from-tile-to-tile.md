@@ -15,4 +15,10 @@ d(T) = D *  [ sin ( pi T / (2T) ) ]^2 = D.
 
 Thus the player covers the distance D in time T. In addition to this, you may want to add slight vertical "bobbing":
 
-h(t) = H*sin ( pi T / (2T) ), H is the maximal vertical shift while walking. It should be really small, say 5-10 centimeters (2-4 inches).
+h(t) = H*sin ( pi t / T ), H is the maximal vertical shift while walking. It should be really small, say 5-10 centimeters (2-4 inches).
+
+Finally, if you need to know how the speed of the player changes in time, here are the expressions:
+
+v(t) = pi*D/(2*T)*sin(pi*t/T) for the horizontal displacement and 
+
+w(t) = pi*H/T*cos( pi t / T ) for the vertical.
