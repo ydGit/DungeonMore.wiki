@@ -12,3 +12,8 @@ When saving the map file (*.tmx format) make sure you save the data as XML. For 
 
 Here is the illustration of the tiled editor and basic dungeon layout:
 ![](https://github.com/ydGit/DungeonMore/blob/master/Previews/usingTiled01.png)
+
+# Referring to actual models
+Each element of the tileset (tile) must correspond to a specific 3D model which will be used when building a 3D model of the dungeon. To specify the name of the model, right click on the particular tile from you tileset and select "Tile properties". Create a property "prefabName" (NOTE the lowercase of the first letter) and assign it a value -- the name of the 3D object. For example
+![](https://github.com/ydGit/DungeonMore/blob/master/Previews/usingTiled02.png)
+here we refer to the 3D model of the simple wall tile "wallTile01".
