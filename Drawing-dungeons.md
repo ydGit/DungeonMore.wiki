@@ -29,3 +29,14 @@ To illustrate further, consider a dungeon set "Brunstom" which has the following
 NOTE: it is assumed that the file name where the model is stored and the name of the object are the same. Here is an example of the object named "wallTile01", which must be stored in the file "wallTile01" and the prefabName used in the tileset must be "wallTile01":
 
 ![](https://github.com/ydGit/DungeonMore/blob/master/Previews/usingTiled03Blender.png)
+
+# Putting it all together
+
+When you have all the models and textures put in proper folders, say "long_path/myDungeon", make sure you have a folder named "levels" there. In that folder two important files must be present:
+
+* currentLevel -- an XML file saved by Tiled, after you created your layout.
+* levelGenerator -- Blend file with the script, which reads the "currentLevel" file and assembles the dungeon from models lying in their respective folders. When opened, this file shows two windows: the first one with the script, the second with the dungeon (if ready):
+
+![](https://github.com/ydGit/DungeonMore/blob/master/Previews/usingTiled04Generator.png)
+
+If everything works properly, pressing "Run script" assembles the dungeon.
