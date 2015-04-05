@@ -6,4 +6,9 @@ To create a basic dungeon layout one can use Tiled, a freely available open-sour
 * columns (optional)
 * ceiling
 
-To draw in each layer of the map images from **only one tileset** should be used. However, the same tileset can be used in several layers. For example we have a tileset "wallTiles" which is used to paint on the layers "wallTilesN" (for north walls) and "wallTilesN" (for south walls).
+To draw in each layer of the map images from **only one tileset** should be used. However, the same tileset can be used in several layers. For example we have a tileset "wallTiles" which is used to paint on the layers "wallTilesN" (for north walls) and "wallTilesS" (for south walls).
+
+When saving the map file (*.tmx format) make sure you save the data as XML. For this go to Edit->Preferences and from the drop-down menu "Store tile layer data as:" choose XML.
+
+Here is the illustration of the tiled editor and basic dungeon layout:
+![](https://github.com/ydGit/DungeonMore/blob/master/Previews/usingTiled01.png)
