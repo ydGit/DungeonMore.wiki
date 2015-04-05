@@ -17,3 +17,11 @@ Here is the illustration of the tiled editor and basic dungeon layout:
 Each element of the tileset (tile) must correspond to a specific 3D model which will be used when building a 3D model of the dungeon. To specify the name of the model, right click on the particular tile from you tileset and select "Tile properties". Create a property "prefabName" (NOTE the lowercase of the first letter) and assign it a value -- the name of the 3D object. For example
 ![](https://github.com/ydGit/DungeonMore/blob/master/Previews/usingTiled02.png)
 here we refer to the 3D model of the simple wall tile "wallTile01".
+
+To illustrate further, consider a dungeon set "Brunstom" which has the following models:
+
+* ceiling/models/ceiling01 --> "prefabName = ceiling01"
+* column/models/column01 --> "prefabName = column01"
+* door/models/door01 --> "prefabName = door01"
+* floor/models/floorTile01 --> "prefabName = floorTile01"
+* wall/models/wall01 --> "prefabName = wall01"
