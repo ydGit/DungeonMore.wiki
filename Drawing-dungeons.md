@@ -25,3 +25,6 @@ To illustrate further, consider a dungeon set "Brunstom" which has the following
 * door/models/door01 --> "prefabName = door01"
 * floor/models/floorTile01 --> "prefabName = floorTile01"
 * wall/models/wall01 --> "prefabName = wall01"
+NOTE: it is assumed that the file name where the model is stored and the name of the object are the same. Here is an example of the object named "wallTile01", which must be stored in the file "wallTile01" and the prefabName used in the tileset must be "wallTile01":
+
+![](https://github.com/ydGit/DungeonMore/blob/master/Previews/usingTiled03Blender.png)
