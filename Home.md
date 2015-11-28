@@ -7,3 +7,10 @@ The project is not fully set up yet, but you may get the idea of what it is abou
 ![](https://github.com/ydGit/DungeonMore/blob/master/Previews/Preview04.png)
 ![](https://github.com/ydGit/DungeonMore/blob/master/Previews/Preview05.png)
 ![](https://github.com/ydGit/DungeonMore/blob/master/Previews/Preview06.png)
+
+Since GitHub is not the best place to keep the 3D and 2D resources here are two places where these resources 
+can be found:
+
+My profile on Opengameart.org:  http://opengameart.org/users/yd
+My profile on Blendswap.com:  http://www.blendswap.com/user/yd
+
